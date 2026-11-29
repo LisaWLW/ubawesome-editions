@@ -1,0 +1,130 @@
+{
+  "schema_version": 1,
+  "status": "published",
+  "edition_date": "2026-11-30",
+  "discoveries": [
+    {
+      "category": "crypto",
+      "headline": "Switzerland lines up 57 partners to share crypto tax data",
+      "why": "From 2028, Switzerland plans to swap information on residents' crypto holdings automatically with 57 jurisdictions, including every EU member state and the UK. It is part of the OECD's Crypto-Asset Reporting Framework, which 75 jurisdictions had committed to by late 2025, and a clear sign that crypto is heading into the same tax daylight as bank accounts. Education, not advice.",
+      "source": "The Block",
+      "meta_credit": "The Block · Brian Danga, edited by James Hunt",
+      "format": "News article",
+      "duration": "~3 min",
+      "url": "https://www.theblock.co/news/regulation/2026-11-26-switzerland-approves-57-jurisdictions-for-crypto-data-exchange-from-2028-446821",
+      "published_date": "26 Nov 2026",
+      "credit": null,
+      "cta": "Read the story"
+    },
+    {
+      "category": "world",
+      "headline": "Victoria changes government in a landslide",
+      "why": "Victorians ended 12 years of Labor government on Saturday, and Liberal leader Jess Wilson, 36, is set to become the state's youngest premier and the first woman elected to the job. Al Jazeera sets out the early count, outgoing Premier Ben Carroll's concession, One Nation's strong regional vote, and what it may mean federally. A clear read on a result the whole country is talking about, with counting still under way.",
+      "source": "Al Jazeera",
+      "meta_credit": "Al Jazeera Staff and news agencies",
+      "format": "News article",
+      "duration": "~5 min",
+      "url": "https://www.aljazeera.com/news/2026/11/29/australias-labor-suffers-landslide-defeat-in-victoria-state-election",
+      "published_date": "29 Nov 2026",
+      "credit": "Photos: William West/AFP, Asanka Ratnayake/Getty Images",
+      "cta": "Read the story"
+    },
+    {
+      "category": "nature",
+      "headline": "A new snake that eats only eggs",
+      "why": "Meet the white-throated egg-eater, Dasypeltis albigularis, a newly described snake from Ethiopia's Harenna Forest that lives entirely on birds' eggs. It took researcher Arthur Tiutenko and colleagues seven years to confirm it, using its shape, its DNA and even breeding it in captivity. A small, patient reminder of how much of the living world is still waiting to be named.",
+      "source": "Discover Wildlife",
+      "meta_credit": "Discover Wildlife · Carys Matthews · study in Herpetozoa",
+      "format": "Nature story",
+      "duration": "~4 min",
+      "url": "https://www.discoverwildlife.com/animal-facts/reptiles/dasypeltis-albigularis-snake",
+      "published_date": "21 Sep 2026",
+      "credit": "Photos: Arthur Tiutenko et al., 2026 (CC BY)",
+      "cta": "Meet the snake"
+    },
+    {
+      "category": "meditation",
+      "headline": "The Dalai Lama on the key to happiness",
+      "why": "In under four minutes, recorded at the Main Tibetan Temple in Dharamsala in 2008, the Dalai Lama explains how caring for the welfare of others brings our own happiness and peace. It pairs with this week's quote, from his reflection on the purpose of life, where he says the basic source of happiness is kindness and warm-heartedness towards others. Watch it before the week takes off, then let one kind act set the tone for your Monday.",
+      "source": "The Office of His Holiness the Dalai Lama",
+      "meta_credit": "dalailama.com · His Holiness the Dalai Lama",
+      "format": "Video",
+      "duration": "3 min 51 s",
+      "url": "https://www.dalailama.com/videos/the-key-to-happiness",
+      "published_date": "Recorded 27 Feb 2008",
+      "credit": null,
+      "cta": "Watch the clip",
+      "quote": {
+        "text": "The key to happiness is peace of mind.",
+        "by": "The Dalai Lama",
+        "source_url": "https://www.dalailama.com/messages/transcripts-and-interviews/the-purpose-of-life-is-to-be-happy"
+      }
+    },
+    {
+      "category": "ideas",
+      "headline": "Climbing cringe mountain when everyone is watching",
+      "why": "Sometimes you have to risk embarrassing yourself to grow, but is that harder when any awkward moment can be filmed and shared? Sana Qadar asks clinical psychologist David Hallford, neuroscientist Kiley Seymour, creator Erica Mallett and broadcaster Abbie Chatfield why we fear embarrassment and how to keep trying anyway. Half an hour for the commute that might make your next brave, awkward step a little easier.",
+      "source": "All in the Mind · ABC Radio National",
+      "meta_credit": "All in the Mind · Sana Qadar · Watching You mini-series",
+      "format": "Podcast",
+      "duration": "30 min",
+      "listen_minutes": 30,
+      "url": "https://www.abc.net.au/listen/programs/allinthemind/cringe-mountain-surveillance-social-media/107336212",
+      "published_date": "27 Nov 2026",
+      "credit": null,
+      "cta": "Listen"
+    },
+    {
+      "category": "creator",
+      "headline": "Kieron Anderson wins the Koori Mail Indigenous Art Award",
+      "why": "Quandamooka and Kullilli artist Kieron Anderson has won the $20,000 major prize for his work Medicine man (2026), and Levi Roberts took the first Youth Award for artists aged 18 to 25. The show, judged by Yorta Yorta curator Dr Kimberley Moulton, is free to visit at Lismore Regional Gallery until 14 February 2027. A lovely reason to see some of the country's finest First Nations artists this summer.",
+      "source": "The Northern Rivers Times",
+      "meta_credit": "The Northern Rivers Times · Lismore Regional Gallery and the Koori Mail",
+      "format": "Arts news",
+      "duration": "~3 min",
+      "url": "https://thenorthernriverstimes.com.au/northern-rivers-local-news/koori-mail-indigenous-art-award-2026-winners/",
+      "published_date": "26 Nov 2026",
+      "credit": "Photo: Elijah Loveday",
+      "cta": "See the winners"
+    },
+    {
+      "category": "ayurveda",
+      "headline": "Ahimsa: pause, be still, heal",
+      "why": "Ayurvedic teacher Maya Tiwari writes about ahimsa, the principle of non-harm, and why pausing and slowing down helps us return to an inner spaciousness she calls our natural state. She closes with a simple candle-gazing practice for letting go of hurt and worry. A gentle start-of-week ritual from the Ayurvedic tradition; general information, not medical advice.",
+      "source": "Banyan Botanicals",
+      "meta_credit": "Banyan Botanicals · The Banyan Insight · Maya Tiwari",
+      "format": "Article",
+      "duration": "~5 min",
+      "url": "https://www.banyanbotanicals.com/blogs/wellness/stillness-with-ahimsa",
+      "published_date": "13 Nov 2020 (updated 20 May 2026, evergreen)",
+      "credit": null,
+      "cta": "Read the article"
+    },
+    {
+      "category": "yoga",
+      "headline": "Fifteen poses for steadier balance",
+      "why": "This Yoga Journal sequence builds balance one step at a time, from Mountain, Chair and Tree to Eagle, Hand-to-Big-Toe and Warrior 2, with short flows that link them together. It ends in Savasana, so you finish calm as well as steady. Good balance helps every walk, stair and step, and this is a kind way to practise it.",
+      "source": "Yoga Journal",
+      "meta_credit": "Yoga Journal · Kiersten Mooney",
+      "format": "Yoga sequence",
+      "duration": "15 poses",
+      "url": "https://www.yogajournal.com/practice/yoga-sequences/fall-yoga-15-poses-proven-build-better-balance/",
+      "published_date": "4 Nov 2015 (updated 31 Jan 2026, evergreen)",
+      "credit": "Photo: Andrew Clark",
+      "cta": "Try the sequence"
+    },
+    {
+      "category": "strength",
+      "headline": "The glute bridge, step by step",
+      "why": "The glute bridge works your glutes, core and hamstrings while you lie on the floor, so it is a friendly first move for building strength. Stylist and Strong Women ambassador Alice Miller walk you through it: feet flat, push through the heels, squeeze at the top and roll down slowly, starting with 20 to 30 reps. When it feels easy, the article shows how to add weight or progress to the hip thrust.",
+      "source": "Stylist",
+      "meta_credit": "Stylist · Chloe Gray · with Alice Miller",
+      "format": "How-to guide",
+      "duration": "~4 min",
+      "url": "https://www.stylist.co.uk/fitness-health/glute-bridge-how-to-do-it-benefits-variations/379059",
+      "published_date": "23 Jun 2020 (evergreen)",
+      "credit": "Photo: Getty",
+      "cta": "Learn the move"
+    }
+  ]
+}
