@@ -1,0 +1,130 @@
+{
+  "schema_version": 1,
+  "status": "published",
+  "edition_date": "2026-12-07",
+  "discoveries": [
+    {
+      "category": "crypto",
+      "headline": "How $1.1 billion in stolen USDC could come back",
+      "why": "The US Justice Department has filed to take ownership of more than $1.1 billion in USDC stolen from Binance on 29 October, a theft US agencies attribute to North Korea's Lazarus Group. Circle froze the tokens across 36 addresses on 18 blockchains, and has agreed to mint matching \"substitute USDC\" for the US once a court orders forfeiture, a clear lesson in what an issuer can and cannot do with a stablecoin. It also shows how the breach began: an employee downloaded malware from someone posing as a job candidate. Education, not advice.",
+      "source": "Bitcoin Magazine",
+      "meta_credit": "Bitcoin Magazine · Micah Zimmerman",
+      "format": "News story",
+      "duration": "~4 min",
+      "url": "https://www.bitcoinmagazine.com/news/doj-forfeit-usdc-binance-hack",
+      "published_date": "24 Nov 2026",
+      "credit": null,
+      "cta": "Read the story"
+    },
+    {
+      "category": "world",
+      "headline": "Still no global carbon price for shipping",
+      "why": "Talks at the UN's International Maritime Organisation ended on Friday without a deal on a carbon price for ships, pushing any such regime to 2029 at the earliest. The US and Saudi Arabia opposed a mandatory price, while the European Union and some Pacific states backed one, and the industry's own International Chamber of Shipping says \"regulatory certainty is urgently needed.\" A short, clear read on why the world's ships are still waiting for rules.",
+      "source": "Baird Maritime (Reuters)",
+      "meta_credit": "Reuters · Enes Tunagur, with Jonathan Saul",
+      "format": "News story",
+      "duration": "~3 min",
+      "url": "https://www.bairdmaritime.com/shipping/no-deal-imo-carbon-price-talks-end-in-deadlock-again",
+      "published_date": "4 Dec 2026",
+      "credit": null,
+      "cta": "Read the story"
+    },
+    {
+      "category": "nature",
+      "headline": "Smuggled spider-tailed vipers go home to the mountains",
+      "why": "Ten spider-tailed horned vipers, found hidden in packets of sunflower seeds at Tehran's airport in October, have been released into the Zagros Mountains of western Iran. These remarkable snakes are named for their spider-shaped tail tip, which they use to lure prey, including birds, and researchers used DNA tests to choose a release site, finding three maternal lines seen in no other population studied. They are now asleep for winter, so we will know how they fared in spring 2027.",
+      "source": "Mongabay",
+      "meta_credit": "Mongabay · Shanna Hanbury, with biologist Behzad Fathinia (University of Ilam)",
+      "format": "News story",
+      "duration": "~3 min",
+      "url": "https://news.mongabay.com/short-article/2026/12/spider-tailed-vipers-concealed-by-smugglers-in-sunflower-seeds-return-to-the-wild-in-iran/",
+      "published_date": "3 Dec 2026",
+      "credit": "Banner image: Matthieu Berroneau",
+      "cta": "Read the story"
+    },
+    {
+      "category": "meditation",
+      "headline": "The Dalai Lama on happiness, at Harvard",
+      "why": "In a 90-minute conversation with Arthur C. Brooks's Harvard class on leadership and happiness, the Dalai Lama says happiness lies in the mind, and that connection with others is the answer to turmoil. \"We need a sense of oneness,\" he tells the students, reminding them that each of us is one of billions of human beings sharing one planet. Read the short report over breakfast, then keep the full talk for a quiet moment this week: a calm way to ease into Monday.",
+      "source": "Harvard Gazette",
+      "meta_credit": "Harvard Gazette · Clea Simon",
+      "format": "Article with link to the full talk (video)",
+      "duration": "~5 min read; 90-min talk",
+      "url": "https://news.harvard.edu/gazette/story/2021/01/in-harvard-session-dalai-lama-sees-connection-as-the-response-to-turmoil/",
+      "published_date": "18 Jan 2021 (evergreen)",
+      "credit": null,
+      "cta": "Read and watch",
+      "quote": {
+        "text": "Real happiness is related to our mind and emotions rather than material prosperity alone.",
+        "by": "The Dalai Lama",
+        "source_url": "https://www.dalailama.com/news/2021/leadership-happiness"
+      }
+    },
+    {
+      "category": "ideas",
+      "headline": "Crayfish: much stranger than you think",
+      "why": "Alie Ward spends an hour and a half with Dr Zac Loughman and Dr Zack Graham, who run the crayfish lab at West Liberty University, and it is a joyful ride. Expect mud towers, blue shells, crayfish that glow under UV light virgin births and the marbled crayfish, along with what pollution does to young crayfish. Pure curiosity for the commute.",
+      "source": "Ologies with Alie Ward",
+      "meta_credit": "Ologies · Alie Ward with Zac Loughman and Zack Graham",
+      "format": "Podcast",
+      "duration": "92 min",
+      "listen_minutes": 92,
+      "url": "https://www.alieward.com/ologies/astacology",
+      "published_date": "2 Dec 2026",
+      "credit": null,
+      "cta": "Listen"
+    },
+    {
+      "category": "creator",
+      "headline": "Mehwish Iqbal's House of Bees, at Bundanon",
+      "why": "Pakistani-born Australian artist Mehwish Iqbal has built a whole exhibition around the beehive, a picture of shared living, migration and home, with five new handwoven silk works made alongside artisans in India, Thailand and Pakistan. In this RUSSH interview she talks about silk that \"carries the memory of the human hand,\" thousands of hand-sculpted porcelain seeds, and a 12-metre silk work made with her daughter, Minnah. Bait-al-Nahl – The House of Bees runs at Bundanon until 14 February 2027 (Wednesday to Sunday, 10am to 4pm; adult tickets $18).",
+      "source": "RUSSH",
+      "meta_credit": "RUSSH · Cassandra Dimitroff, with Mehwish Iqbal",
+      "format": "Artist interview",
+      "duration": "~6 min",
+      "url": "https://www.russh.com/mehwish-iqbal-bundanon-bait-al-nahl/",
+      "published_date": "4 Nov 2026",
+      "credit": null,
+      "cta": "Meet the artist"
+    },
+    {
+      "category": "ayurveda",
+      "headline": "Could wobbly-surface workouts help the ageing brain?",
+      "why": "In a trial of 162 independent adults aged 65 and over with mild cognitive impairment, those who did strengthening exercises on balance pads and exercise balls twice a week for 24 weeks did better on two thinking tests than a group doing gentle stretching and relaxation. Loughborough University's Eef Hogervorst and Thom Wilcockson, with Oxford's Ahmet Begde, are honest that the differences were modest and may not change everyday life. A thoughtful, measured read on keeping body and brain active together. General information, not medical advice.",
+      "source": "Loughborough University (The Conversation)",
+      "meta_credit": "Loughborough University · Eef Hogervorst, Thom Wilcockson and Ahmet Begde",
+      "format": "Research explainer",
+      "duration": "~5 min",
+      "url": "https://www.lboro.ac.uk/news-events/news/2026/december/exercise-that-challenges-balance/",
+      "published_date": "1 Dec 2026",
+      "credit": null,
+      "cta": "Read the research"
+    },
+    {
+      "category": "yoga",
+      "headline": "A free beginner's flow from Queensland",
+      "why": "Health and Wellbeing Queensland's free sequence starts with ten slow belly breaths, then moves through cat and cow, downward dog, warrior 2, reverse warrior and side angle, before a reclined twist, happy baby and at least five minutes of rest. Each pose comes with a breath count and a simple tip, such as padding under sensitive knees or a wall for balance. An easy Monday ritual to roll out the mat for; check with your doctor first if you are new to exercise.",
+      "source": "Health and Wellbeing Queensland",
+      "meta_credit": "Health and Wellbeing Queensland (Queensland Government)",
+      "format": "Practice guide",
+      "duration": "~15 min practice",
+      "url": "https://hw.qld.gov.au/blog/workout/yoga-for-beginners",
+      "published_date": "Updated 1 Oct 2026 (evergreen)",
+      "credit": null,
+      "cta": "Start the flow"
+    },
+    {
+      "category": "strength",
+      "headline": "The plank: shorter and better beats longer and sloppy",
+      "why": "\"A shorter plank with good form is better than a longer plank with sloppy form,\" says this clear Banner Health guide: elbows under shoulders, one straight line from head to heels, glutes squeezed and breathing steady. Beginners can start with holds of 10 to 30 seconds, drop to the knees or use a wall, and later try side planks or shoulder taps. Stop if you feel pain rather than muscle fatigue, and check with your doctor first if you have shoulder, wrist or back problems.",
+      "source": "Banner Health",
+      "meta_credit": "Banner Health · Regan Olsson, with Banner Sports Medicine",
+      "format": "How-to guide",
+      "duration": "~4 min",
+      "url": "https://www.bannerhealth.com/healthcareblog/advise-me/how-to-do-a-plank-right-and-get-the-most-benefits",
+      "published_date": "10 Oct 2025 (evergreen)",
+      "credit": null,
+      "cta": "Learn the move"
+    }
+  ]
+}
