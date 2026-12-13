@@ -1,0 +1,130 @@
+{
+  "schema_version": 1,
+  "status": "published",
+  "edition_date": "2026-12-14",
+  "discoveries": [
+    {
+      "category": "crypto",
+      "headline": "Nasdaq plans a venue for tokenised shares",
+      "why": "Nasdaq has announced Latitude ATS, a planned venue where US-listed companies can choose to issue tokenised versions of their own shares, called Nasdaq Equity Tokens, with a target launch in the second quarter of 2027, subject to regulatory approval. Each token transfer would move the real underlying share, holders would keep full economic and voting rights, and BNY and Payward would handle custody and settlement. A clear explainer on how stocks may start to move on-chain, and why Nasdaq's opt-in approach differs from rivals; education, not advice.",
+      "source": "Finance Magnates",
+      "meta_credit": "Finance Magnates · Tanya Chepkova",
+      "format": "News article",
+      "duration": "~5 min",
+      "url": "https://financemagnates.com/institutional-forex/nasdaq-plans-tokenised-stock-venue-where-issuers-decide-what-goes-on-chain",
+      "published_date": "11 Dec 2026",
+      "credit": null,
+      "cta": "Read the story"
+    },
+    {
+      "category": "world",
+      "headline": "Belgium's government collapses over the budget",
+      "why": "Belgian Prime Minister Bart De Wever has resigned after more than a year of deadlock over how to cut €10 billion from the deficit by 2029, and King Philippe has accepted, asking the government to stay on as caretaker. Belgium is one of the EU's most indebted countries, with debt forecast at 110% of GDP this year, while the government also wants to spend more on defence. What comes next is unclear and a new election may be needed, in a country where De Wever took seven months just to build his coalition.",
+      "source": "Euronews",
+      "meta_credit": "Euronews · Emma De Ruiter, with AFP and AP",
+      "format": "News article",
+      "duration": "~4 min",
+      "url": "https://www.euronews.com/2026/12/12/belgian-government-collapses-as-king-accepts-pm-bart-de-wevers-resignation",
+      "published_date": "12 Dec 2026",
+      "credit": null,
+      "cta": "Read the story"
+    },
+    {
+      "category": "nature",
+      "headline": "A snake kept in a jar since 1965 is a new species",
+      "why": "A student sorting specimens at the Illinois Natural History Survey noticed that a garter snake collected in Mexico in 1965 didn't match any known species, and it has now been named Thamnophis citlaltepetl, after the Indigenous name for Pico de Orizaba. Nathan Kutok went back to the region with Mexican colleagues, found six more, and the team confirmed the difference with physical and DNA comparisons. It lives in montane cloud forests that have lost more than half their cover, a reminder that museum collections still hold surprises worth protecting.",
+      "source": "ScienceDaily (University of Illinois Urbana-Champaign)",
+      "meta_credit": "ScienceDaily · University of Illinois News Bureau, on research in ZooKeys by Nathan J. Kutok, Kaitlin M. Karl, Mark A. Davis and colleagues",
+      "format": "Article",
+      "duration": "~5 min",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261207182458.htm",
+      "published_date": "9 Dec 2026",
+      "credit": "Photo: Fred Zwicky (University of Illinois)",
+      "cta": "Read the story"
+    },
+    {
+      "category": "meditation",
+      "headline": "Six lessons on hope from the Dalai Lama",
+      "why": "Our quote of the week comes from a conversation between the Dalai Lama and scientists Elissa Epel and Lani Shiota on keeping hope, courage and compassion in hard times. Mind & Life turned it into six plain lessons: accept that things change, cultivate peace of mind, turn your attention from yourself to others, notice when you fixate on problems, remember how connected we are, and act from hope. A calm way to start the week, with a link to the full recorded dialogue. First published 17 December 2021.",
+      "source": "Mind & Life Institute",
+      "meta_credit": "Mind & Life Institute · dialogue with His Holiness the Dalai Lama, Elissa Epel and Michelle (Lani) Shiota",
+      "format": "Article + video",
+      "duration": "~6 min read",
+      "url": "https://www.mindandlife.org/media/embracing-hope-in-times-of-crisis-6-lessons-from-the-dalai-lama-and-leading-scientists/",
+      "published_date": "17 Dec 2021",
+      "credit": null,
+      "cta": "Read the six lessons",
+      "quote": {
+        "text": "If one is seriously concerned about one's well-being, one has to really open up one's heart and create space for others.",
+        "by": "The Dalai Lama",
+        "source_url": "https://www.mindandlife.org/media/embracing-hope-in-times-of-crisis-6-lessons-from-the-dalai-lama-and-leading-scientists/"
+      }
+    },
+    {
+      "category": "ideas",
+      "headline": "Can a chatbot be as good as a therapist?",
+      "why": "Freakonomics Radio asks whether AI can help with the shortage of therapists, talking with Dartmouth's Nick Jacobson, whose team built a therapy bot called Therabot and tested it in a randomised trial. Economist Sherry Glied and psychologist Pim Cuijpers add the bigger picture, including what we know about how well therapy works and the risks of confiding in a general chatbot. A thoughtful 58-minute listen on hope and caution in AI; general information, not medical advice.",
+      "source": "Freakonomics Radio",
+      "meta_credit": "Freakonomics Radio · Stephen J. Dubner (episode 699)",
+      "format": "Podcast",
+      "duration": "58 min",
+      "listen_minutes": 58,
+      "url": "https://freakonomics.com/podcast/is-a-chatbot-as-good-as-a-therapist/",
+      "published_date": "11 Dec 2026",
+      "credit": null,
+      "cta": "Listen"
+    },
+    {
+      "category": "creator",
+      "headline": "The Choir of Hard Knocks, 20 years on",
+      "why": "Twenty years after Jonathon Welch formed a choir with people facing homelessness, addiction and hard times, ABC News checks in as it prepares for its anniversary concert at Melbourne's Palais Theatre. Original member Simon still comes to rehearsal every Monday and credits the choir with giving him a place to belong, and Welch returns alongside co-artistic directors Danielle Matthews and Adam Przewlocki. The new series, The Choir of Hard Knocks: A New Chorus, with Missy Higgins, Bernard Fanning and more, is streaming on ABC iview.",
+      "source": "ABC News",
+      "meta_credit": "ABC News · Anastasia Safioleas",
+      "format": "Article",
+      "duration": "~6 min",
+      "url": "https://www.abc.net.au/news/2026-12-13/choir-of-hard-knocks-20-years-later/107420000",
+      "published_date": "13 Dec 2026",
+      "credit": null,
+      "cta": "Read the story"
+    },
+    {
+      "category": "ayurveda",
+      "headline": "Sleep well the Ayurvedic way, by your dosha",
+      "why": "Ayurveda counts sleep, nidra, as one of the three pillars of health, and this guide explains its 'Ayurvedic clock' and the evening rituals that suit each dosha. The general advice is to eat dinner about two hours before bed, put screens away an hour before sleep and be in bed by about 10pm, with warm, grounding food and oil massage for vata, a cool room for pitta and an after-dinner walk for kapha. Medically reviewed and gentle to try on a warm summer night; general information, not medical advice, so check with a practitioner before trying any herbs.",
+      "source": "Healthline",
+      "meta_credit": "Healthline · Shirin Mehrotra, medically reviewed by Dominique Fontaine, BSN, RN",
+      "format": "Article",
+      "duration": "~8 min",
+      "url": "https://www.healthline.com/health/sleep/an-ayurvedic-guide-to-sleep",
+      "published_date": "20 Apr 2021",
+      "credit": null,
+      "cta": "Read the guide"
+    },
+    {
+      "category": "yoga",
+      "headline": "Five stretches you can do at your desk",
+      "why": "Monday at a desk is easier with five simple chair poses from yoga teacher-trainer Patrick Franco, each held for 5 to 10 breaths. Reach your interlaced palms overhead, twist, lean into a side bend, cross an ankle over your knee and finish with a wide forward fold to ease the back after hours of sitting. No mat or change of clothes needed; move gently and skip anything that hurts.",
+      "source": "Outside",
+      "meta_credit": "Outside · Patrick Franco (YogaRenew Teacher Training)",
+      "format": "How-to guide",
+      "duration": "~5 min",
+      "url": "https://www.outsideonline.com/health/training-performance/desk-yoga?scope=anon",
+      "published_date": "27 Jul 2025",
+      "credit": null,
+      "cta": "Try the stretches"
+    },
+    {
+      "category": "strength",
+      "headline": "The incline push-up: a kinder way in",
+      "why": "Pushing up from a bench or a sturdy surface builds chest, shoulder and arm strength while taking some of your body weight off, so it's a friendly way to start push-ups. NASM's guide sets it up in four steps: hands wider than your shoulders, body straight from head to heels with your core braced, lower your chest towards the edge, then press back up. Keep your hips from sagging and your head in line, and stop if anything hurts.",
+      "source": "NASM",
+      "meta_credit": "National Academy of Sports Medicine · Exercise Library",
+      "format": "How-to guide",
+      "duration": "~3 min",
+      "url": "https://www.nasm.org/exercise-library/incline-push-up",
+      "published_date": "Evergreen guide (undated)",
+      "credit": null,
+      "cta": "Learn the move"
+    }
+  ]
+}
