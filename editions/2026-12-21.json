@@ -1,0 +1,131 @@
+{
+  "schema_version": 1,
+  "status": "published",
+  "edition_date": "2026-12-21",
+  "discoveries": [
+    {
+      "category": "crypto",
+      "headline": "Bitcoin's quantum-safety plan gets a rethink: meet Waystone",
+      "why": "Bitcoin developers have revised their plan to protect the network from future quantum computers, and the new version, Waystone, drops the controversial \"Tripwire\" that could have switched off part of how coins are spent. Proposed by Bitcoin Core developer Pieter Wuille on the Delving Bitcoin forum, it keeps protection signalled by a new address format starting with \"bc1z\", while making the extra post-quantum backup optional rather than required. It is still a proposal with no activation date, so nothing changes for holders today, but it's a clear look at how Bitcoin plans for the long term. Education, not advice.",
+      "source": "ForkLog",
+      "meta_credit": "ForkLog · news desk",
+      "format": "News article",
+      "duration": "~4 min",
+      "url": "https://forklog.com/en/bitcoin-developers-revise-quantum-resistant-plan-following-criticism/",
+      "published_date": "18 Dec 2026",
+      "credit": null,
+      "cta": "Read the story"
+    },
+    {
+      "category": "world",
+      "headline": "Australia's jobless rate dips, but the jobs market is flashing warning signs",
+      "why": "Unemployment fell from 4.9% to 4.8% in November, yet Fear & Greed's Sean Aylmer and Michael Thompson explain why the picture underneath is softer: part-time jobs rose by 60,000 while full-time jobs fell by 42,000, and hours worked went down. Sean expects unemployment to drift above 5% and a rate cut to become likely in the second half of next year. The episode also covers eased competition rules to keep Woolworths shelves stocked and the former owner of David Jones looking set to regain control. Education, not advice.",
+      "source": "Fear & Greed",
+      "meta_credit": "Fear & Greed · Sean Aylmer and Michael Thompson",
+      "format": "Podcast episode",
+      "duration": "17 min",
+      "listen_minutes": 17,
+      "url": "https://fearandgreed.com.au/fear-and-greed-business-podcast/unemployment-falls-but-the-jobs-market-is-flashing-warning-signs",
+      "published_date": "18 Dec 2026",
+      "credit": null,
+      "cta": "Listen to the episode"
+    },
+    {
+      "category": "nature",
+      "headline": "A tree snail thought extinct turns up alive in Tahiti",
+      "why": "Partula cytherea, a tiny Polynesian tree snail believed to be extinct, has been found alive on Mount Marau in Tahiti. The find caps 11 years of a rescue that began when London Zoo and partners saved the last individuals of 15 Partula species in the early 1990s: this year alone, 3,763 zoo-bred snails travelled more than 15,000 km home, bringing releases to almost 50,000. \"These snails are incredibly resilient,\" says London Zoo's Sam Aberdeen, and it's a gentle reminder that patient conservation works.",
+      "source": "ZSL London Zoo",
+      "meta_credit": "ZSL London Zoo · zoo stories",
+      "format": "Nature story",
+      "duration": "~4 min",
+      "url": "https://www.londonzoo.org/zoo-stories/news/rare-snail-thought-be-extinct-rediscovered-wild",
+      "published_date": "16 Dec 2026",
+      "credit": "Photos: Justin Gerlach and ZSL",
+      "cta": "Read the story"
+    },
+    {
+      "category": "meditation",
+      "headline": "The Dalai Lama: happiness comes from a calm mind",
+      "why": "Our quote of the week comes from a talk the Dalai Lama gave in Nottingham, England, in May 2008, on why compassion is the real source of happiness. He explains, in his plain and warm way, that a calm mind matters more than physical comfort, that anger and fear cloud our judgment, and that caring for others gives us inner strength and less fear. Read it slowly on a Monday morning: it's a lovely way to set down stress and start the week from the inside out.",
+      "source": "Study Buddhism",
+      "meta_credit": "Study Buddhism · talk by His Holiness the Dalai Lama, transcribed and lightly edited by Dr Alexander Berzin",
+      "format": "Talk (transcript)",
+      "duration": "~9 min read",
+      "url": "https://studybuddhism.com/en/essentials/universal-values/compassion-as-a-source-of-happiness",
+      "published_date": "Talk given May 2008",
+      "credit": null,
+      "cta": "Read the talk",
+      "quote": {
+        "text": "Material comfort can come through physical effort, but mental comfort has to come through mental effort.",
+        "by": "The Dalai Lama",
+        "source_url": "https://studybuddhism.com/en/essentials/universal-values/compassion-as-a-source-of-happiness"
+      }
+    },
+    {
+      "category": "ideas",
+      "headline": "What young democracies can teach the rest of the world",
+      "why": "Guyanese journalist Janelle A.N. Persaud grew up in a country where freedom has often felt insecure, and she argues that established democracies have a lot to learn from countries like hers. In this TED talk she looks at what young democracies need to thrive, where democratic systems weaken or fail, and offers ideas on how to shape them. It ends with a short Q&A with TED's Kelly Stoetzel: a fresh, hopeful angle on a big question.",
+      "source": "TED Talks Daily",
+      "meta_credit": "TED Talks Daily · Janelle A.N. Persaud",
+      "format": "Podcast episode",
+      "duration": "15 min",
+      "listen_minutes": 15,
+      "url": "https://shows.acast.com/ttd/episodes/tid189794tid",
+      "published_date": "17 Dec 2026",
+      "credit": null,
+      "cta": "Listen to the talk"
+    },
+    {
+      "category": "creator",
+      "headline": "Kent Monkman's first Australian solo show is free in Melbourne",
+      "why": "Cree artist Kent Monkman uses humour and satire to retell colonial history from Indigenous perspectives, often through his time-travelling, shape-shifting alter ego, Miss Chief Eagle Testickle. Miss Chief's Picture Show at ACCA surveys more than three decades of his film and performance work, alongside new work and excerpts from The Miss Chief Cycle, an opera in development. Entry is free, and it runs until 21 February 2027, so it's an easy one to add to a summer day in Melbourne.",
+      "source": "Australian Centre for Contemporary Art (ACCA)",
+      "meta_credit": "ACCA · curated by Myles Russell-Cook",
+      "format": "Exhibition",
+      "duration": "11 Dec 2026 – 21 Feb 2027",
+      "url": "https://acca.melbourne/exhibition/kent-monkman-miss-chiefs-picture-show/",
+      "published_date": "Opened 11 Dec 2026",
+      "credit": "Artist: Kent Monkman",
+      "cta": "Plan your visit"
+    },
+    {
+      "category": "ayurveda",
+      "headline": "Why we get shorter as we age, and what helps",
+      "why": "Most of the height we lose with age goes from the spine, as the discs between our vertebrae lose water and posture slowly rounds forward. Christopher Anderson of Torrens University Australia explains when it starts (often in our 30s and 40s), how much is typical (in one long-running study, about 2 cm for men and 2.4 cm for women between ages 36 and 69), and why a loss of 3 cm or more is worth raising with a doctor. Exercise can't undo the change, but targeted exercise can slow it. General information, not medical advice.",
+      "source": "The Conversation",
+      "meta_credit": "The Conversation · Christopher Anderson, Torrens University Australia",
+      "format": "Explainer article",
+      "duration": "~6 min",
+      "url": "https://theconversation.com/why-do-adults-get-shorter-as-they-age-and-how-much-height-do-they-actually-lose-291543",
+      "published_date": "9 Nov 2026",
+      "credit": null,
+      "cta": "Read the explainer"
+    },
+    {
+      "category": "yoga",
+      "headline": "The seated twist: a gentle wring for your spine",
+      "why": "Experience Life senior editor Maggie Fazeli Fard breaks down the seated twist step by step: cross one knee over, lengthen on the inhale, turn on the exhale and stay for four or five breaths each side. Her key cues are to start the turn from the base of the spine rather than the neck, and never to muscle it with your arms. Sit on a block or a sturdy chair if the floor feels hard, and try it as a calm pause in the day.",
+      "source": "Experience Life",
+      "meta_credit": "Experience Life · Maggie Fazeli Fard",
+      "format": "Pose guide",
+      "duration": "~4 min",
+      "url": "https://experiencelife.lifetime.life/article/break-it-down-the-seated-twist/",
+      "published_date": "26 Apr 2022",
+      "credit": null,
+      "cta": "Try the pose"
+    },
+    {
+      "category": "strength",
+      "headline": "The reverse lunge: strong legs, one step back",
+      "why": "The reverse lunge works your glutes, quads, hamstrings, calves and core, all from one simple step backwards. Hinge Health's guide walks you through it: step one leg back onto the ball of your foot, bend the front knee to about 90 degrees with it over the ankle and most of your weight on the front leg, then push through the front foot to stand. Hold a table or countertop for balance at first, or slide the back foot on a towel to make it gentler.",
+      "source": "Hinge Health",
+      "meta_credit": "Hinge Health · exercise guides",
+      "format": "Exercise guide",
+      "duration": "~4 min",
+      "url": "https://www.hingehealth.com/gb/en/resources/articles/reverse-lunges/",
+      "published_date": "Updated 7 May 2025",
+      "credit": null,
+      "cta": "Learn the move"
+    }
+  ]
+}
