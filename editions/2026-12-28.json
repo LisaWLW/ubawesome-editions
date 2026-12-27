@@ -1,0 +1,131 @@
+{
+  "schema_version": 1,
+  "status": "published",
+  "edition_date": "2026-12-28",
+  "discoveries": [
+    {
+      "category": "crypto",
+      "headline": "A proposal to burn Ripple's escrowed XRP, and how a blockchain decides",
+      "why": "A developer has proposed an XRP Ledger amendment, called EscrowBurn, that would destroy about 30.8 billion XRP held in Ripple's escrows instead of releasing it to Ripple. CryptoSlate explains why that's far from happening: it hasn't entered formal voting, no protocol engineer had reviewed the AI-written code when it was submitted, and any amendment needs more than 80% of trusted validators for two weeks in a row. A clear lesson in how changes to a blockchain actually get made. Education, not advice.",
+      "source": "CryptoSlate",
+      "meta_credit": "CryptoSlate · Oluwapelumi Adejumo",
+      "format": "News article",
+      "duration": "~5 min",
+      "url": "https://cryptoslate.com/xrps-brutal-year-ends-with-a-proposal-to-destroy-25-billion-of-ripples-holdings/",
+      "published_date": "25 Dec 2026",
+      "credit": null,
+      "cta": "Read the story"
+    },
+    {
+      "category": "world",
+      "headline": "The year the space race took off",
+      "why": "Fear & Greed's Sean Aylmer and Michael Thompson pick the biggest space stories of 2026, from reusable rockets and SpaceX catching a Starship spacecraft to Artemis II and the race back to the Moon and on to Mars. It's a quick, cheerful look at how space became a business as well as an adventure. An eight-minute listen from the show's summer series.",
+      "source": "Fear & Greed",
+      "meta_credit": "Fear & Greed · Sean Aylmer and Michael Thompson",
+      "format": "Podcast episode",
+      "duration": "8 min",
+      "listen_minutes": 8,
+      "url": "https://omny.fm/shows/fear-and-greed/the-year-the-space-race-took-off",
+      "published_date": "26 Dec 2026",
+      "credit": null,
+      "cta": "Listen to the episode"
+    },
+    {
+      "category": "nature",
+      "headline": "The Zanzibar tree hyrax: a new species with a strange cry, and fewer than 200 left",
+      "why": "Scientists have confirmed that the Zanzibar tree hyrax, a small furry relative of the elephant, is a species of its own, set apart by its fur, its skull and a loud cry called a \"chackle\" never recorded on the mainland. Fewer than 200 are thought to remain, mostly on the island of Unguja, where forest clearing, hunting and rising seas threaten them. The researchers are asking for its caves to be protected and its forests restored, so it can be saved as soon as it's named.",
+      "source": "EurekAlert! (University of Helsinki)",
+      "meta_credit": "University of Helsinki · study led by Hanna Rosti",
+      "format": "Science news release",
+      "duration": "~3 min",
+      "url": "https://www.eurekalert.org/news-releases/1155592",
+      "published_date": "11 Dec 2026",
+      "credit": "Photo: Hanna Rosti / University of Helsinki",
+      "cta": "Meet the hyrax"
+    },
+    {
+      "category": "meditation",
+      "headline": "The Dalai Lama: caring for others is the way to your own happiness",
+      "why": "Our quote of the week comes from a warm interview with the Dalai Lama by Lion's Roar editor Melvin McLeod, on why our own happiness and other people's never really pull against each other. He explains that a self-centred attitude brings anxiety, loneliness, fear and anger, while affection and compassion bring a calmer, happier life. A gentle read for the last Monday of the year, to set down stress and start the week with an open heart. First published 29 July 2016.",
+      "source": "Lion's Roar",
+      "meta_credit": "Lion's Roar · interview by Melvin McLeod",
+      "format": "Interview",
+      "duration": "~13 min read",
+      "url": "https://www.lionsroar.com/the-ultimate-happiness-dalai-lama/",
+      "published_date": "29 Jul 2016",
+      "credit": null,
+      "cta": "Read the interview",
+      "quote": {
+        "text": "There is no conflict, because caring about others' well-being is the best way to achieve your own happiness.",
+        "by": "The Dalai Lama",
+        "source_url": "https://www.lionsroar.com/the-ultimate-happiness-dalai-lama/"
+      }
+    },
+    {
+      "category": "ideas",
+      "headline": "Why a grudge hurts you more than the person you're angry at",
+      "why": "Stanford psychologist Fred Luskin, who directs the Stanford Forgiveness Project, tells Hidden Brain's Shankar Vedantam why old resentments weigh most on the person carrying them. He talks about stress responses, the \"unenforceable expectations\" we place on others, and forgiveness as a way to look after your own wellbeing, then answers listeners' questions. A thoughtful listen for the week you set down the old year.",
+      "source": "Hidden Brain",
+      "meta_credit": "Hidden Brain · Shankar Vedantam with Fred Luskin",
+      "format": "Podcast episode",
+      "duration": "1 hr 42 min",
+      "listen_minutes": 102,
+      "url": "https://www.hiddenbrain.org/?p=6172",
+      "published_date": "21 Dec 2026",
+      "credit": null,
+      "cta": "Listen to the episode"
+    },
+    {
+      "category": "creator",
+      "headline": "Atong Atem's first major solo show is free at NGV in Melbourne",
+      "why": "Melbourne-based South Sudanese artist Atong Atem makes bold portrait photographs, adorning her body with textiles, paint and symbolic objects, and drawing on African studio photography, family archives and Dinka Bor culture. Passage: The Art of Atong Atem gathers new and earlier series at The Ian Potter Centre: NGV Australia in Fed Square, open daily from 10am to 5pm until 14 June 2027. Free entry, and a lovely summer outing.",
+      "source": "National Gallery of Victoria",
+      "meta_credit": "NGV · Passage: The Art of Atong Atem",
+      "format": "Exhibition",
+      "duration": "Until 14 Jun 2027",
+      "url": "https://www.ngv.vic.gov.au/exhibition/passage-the-art-of-atong-atem/",
+      "published_date": "Opened 30 Oct 2026",
+      "credit": null,
+      "cta": "Plan your visit"
+    },
+    {
+      "category": "ayurveda",
+      "headline": "Seven gentle steps for an Ayurvedic morning ritual",
+      "why": "Lauren Gernady of the Kripalu School of Ayurveda lays out a simple morning ritual in seven steps: rise before sunrise, scrape your tongue, sip warm water with lemon, rinse your nose, refresh your eyes, give yourself an oil massage before a warm shower, then move your body. Try one or two this week as a calm way to begin 2027, and keep what feels good. General information, not medical advice.",
+      "source": "Kripalu Center for Yoga & Health",
+      "meta_credit": "Kripalu · Lauren Gernady, Kripalu School of Ayurveda",
+      "format": "Article",
+      "duration": "~4 min",
+      "url": "https://kripalu.org/resources/creating-ayurvedic-morning-routine-seven-easy-steps",
+      "published_date": "Evergreen article (undated)",
+      "credit": null,
+      "cta": "Read the seven steps"
+    },
+    {
+      "category": "yoga",
+      "headline": "Low lunge: open your hips and reach for the sky",
+      "why": "Low lunge, or anjaneyasana, stretches the front of your hips and thighs and lifts your chest, a welcome change after days of sitting at long lunches and on the couch. MasterClass walks you through it: front knee over ankle, back knee down, arms raised, then a gentle backbend if it feels right, with a folded blanket under the back knee for comfort. Go only as far as feels good.",
+      "source": "MasterClass",
+      "meta_credit": "MasterClass",
+      "format": "How-to article",
+      "duration": "~4 min",
+      "url": "https://www.masterclass.com/articles/anjaneyasana",
+      "published_date": "Updated 26 Apr 2022",
+      "credit": null,
+      "cta": "Learn the pose"
+    },
+    {
+      "category": "strength",
+      "headline": "The sit-to-stand: strong legs from an ordinary chair",
+      "why": "Standing up from a chair, slowly and with control, is one of the simplest ways to keep your legs strong for everyday life. In Fit&Well, physical therapists Neha Sabharwal and Jimmy Pang explain how: sit at the front of the seat, lean forward a little, push through your feet to stand, then lower slowly instead of dropping. Start with five controlled reps and build towards 8 to 12, two or three times a week.",
+      "source": "Fit&Well",
+      "meta_credit": "Fit&Well · Maddy Biddulph",
+      "format": "How-to article",
+      "duration": "~4 min",
+      "url": "https://www.fitandwell.com/exercise/bodyweight-exercises/sit-to-stand-exercise",
+      "published_date": "24 Nov 2026",
+      "credit": null,
+      "cta": "Try the move"
+    }
+  ]
+}
